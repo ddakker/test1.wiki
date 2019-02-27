@@ -2,14 +2,15 @@
 https://github.com/kubernetes-sigs/kubespray
 
 ## UI 대시보드 사용을 위한 인증 정보 추가
-
-    cat > dashboard-adminuser.yaml <<EOF
-    apiVersion: v1
-    kind: ServiceAccount
-    metadata:
-      name: admin-user
-      namespace: kube-system
-    EOF
+``
+cat > dashboard-adminuser.yaml <<EOF
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: admin-user
+  namespace: kube-system
+EOF
+``
 --------------
     cat > dashboard-adminuser-role.yaml <<EOF
     apiVersion: rbac.authorization.k8s.io/v1
