@@ -30,3 +30,9 @@ https://github.com/kubernetes-sigs/kubespray
     kubectl -n kube-system describe secret $(kubectl -n kube-system get secret | grep admin-user | awk '{print $1}')
 
 #### 대시보드 URL 확인
+    kubecel cluster-info
+    
+    Kubernetes master is running at https://192.168.23.63:6443
+    coredns is running at https://192.168.23.63:6443/api/v1/namespaces/kube-system/services/coredns:dns/proxy
+    **kubernetes-dashboard is running at https://192.168.23.63:6443/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy**
+    KubeRegistry is running at https://192.168.23.63:6443/api/v1/namespaces/kube-system/services/registry:registry/proxy
